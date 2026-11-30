@@ -1,0 +1,24 @@
+{
+  "imageUrl": "https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/WOT.png",
+  "screenshots": [
+    "https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/1.png",
+    "https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/2.png",
+    "https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/3.png",
+    "https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/4.png",
+    "https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/5.png"
+  ],
+  "locales": {
+    "en": {
+      "name": "Wind of Time",
+      "description": ""
+    },
+    "ru": {
+      "name": "Wind of Time",
+      "description": ""
+    },
+    "uk": {
+      "name": "Wind of Time",
+      "description": ""
+    }
+  }
+}
