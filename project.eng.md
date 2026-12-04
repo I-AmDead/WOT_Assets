@@ -1,12 +1,26 @@
-# Wind of Time {.text-center}
+::: project-name
+Wind of Time
+:::
 
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/WOT.png" alt="Wind of Time cover" style="width: 100%; max-width: 760px;"></p>
+::: card-image
+![Card](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/WOT.png)
+:::
+
+::: cover
+![Cover](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/WOT.png)
+:::
+
+::: screenshots
+![Screenshot 1](https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/1.png)
+![Screenshot 2](https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/2.png)
+![Screenshot 3](https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/3.png)
+![Screenshot 4](https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/4.png)
+![Screenshot 5](https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/5.png)
+:::
 
 ::: buttons
 [OGSR Discord](https://discord.gg/Q6QDxbNcfR)
 :::
-
----
 
 <span style="color: #f0a25b;">**Platform**</span> · OGSR Engine  
 <span style="color: #f0a25b;">**Developer**</span> · akmc47u
@@ -31,16 +45,5 @@ In the autumn of 2014, the largest emission in history occurred near the Chernob
 <summary>Download Links</summary>
 
 - **OGSR Store** — click **Download** at the bottom of the page.
-
-</details>
-
-<details>
-<summary>Screenshots</summary>
-
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/1.png" alt="Screenshot 1"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/2.png" alt="Screenshot 1"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/3.png" alt="Screenshot 1"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/41.png" alt="Screenshot 1"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/5.png" alt="Screenshot 1"></p>
 
 </details>

@@ -1,12 +1,26 @@
-# Wind of Time {.text-center}
+::: project-name
+Wind of Time
+:::
 
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/WOT.png" alt="Обкладинка Wind of Time" style="width: 100%; max-width: 760px;"></p>
+::: card-image
+![Картка](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/WOT.png)
+:::
+
+::: cover
+![Обкладинка](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/WOT.png)
+:::
+
+::: screenshots
+![Скріншот 1](https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/1.png)
+![Скріншот 2](https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/2.png)
+![Скріншот 3](https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/3.png)
+![Скріншот 4](https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/4.png)
+![Скріншот 5](https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/5.png)
+:::
 
 ::: buttons
 [Discord OGSR](https://discord.gg/Q6QDxbNcfR)
 :::
-
----
 
 <span style="color: #f0a25b;">**Платформа**</span> · OGSR Engine  
 <span style="color: #f0a25b;">**Розробник**</span> · akmc47u
@@ -31,16 +45,5 @@
 <summary>Посилання для завантаження</summary>
 
 - **OGSR Store** — натисніть **Завантажити** внизу сторінки.
-
-</details>
-
-<details>
-<summary>Скріншоти</summary>
-
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/1.png" alt="Скріншот 1"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/2.png" alt="Скріншот 1"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/3.png" alt="Скріншот 1"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/41.png" alt="Скріншот 1"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/WOT_Assets/main/screenshots/5.png" alt="Скріншот 1"></p>
 
 </details>
